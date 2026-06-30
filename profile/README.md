@@ -2,7 +2,7 @@
 
 Open-source tools for turning product ideas and Visily designs into production-ready interfaces with AI agents.
 
-Visily is an AI-powered UI design tool for product teams, founders, business analysts, developers, and non-designers. This GitHub org shares MCP plugins, AI-ready design systems, agent workflows, and examples that help teams move from wireframes to frontend implementation faster.
+Visily is an AI design canvas that turns text prompts, screenshots, URLs, diagrams and more into UI designs that can be edited like a Google Slide. This GitHub org shares MCP plugins, AI-ready design systems, agent workflows, and examples that help teams move from wireframes to frontend implementation faster.
 
 ## What you’ll find here
 
