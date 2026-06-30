@@ -1,8 +1,8 @@
-# Visily Open Source
+# Hey, we're Visily.
 
-Open-source tools for turning product ideas and Visily designs into production-ready interfaces with AI agents.
+We like to share tools for turning product ideas and designs into production-ready interfaces with AI agents.
 
-Visily is an AI design canvas that turns text prompts, screenshots, URLs, diagrams and more into UI designs that can be edited like a Google Slide. This GitHub org shares MCP plugins, AI-ready design systems, agent workflows, and examples that help teams move from wireframes to frontend implementation faster.
+Our product (Visily, of course) is an AI design canvas that turns text prompts, screenshots, URLs, diagrams and more into UI designs that can be edited like a Google Slide. Naturally, this is where you'll find repos for Visily-specific things, such as our MCP plugins, but we also share vendor-agnostic tools, such as AI-ready design systems and agent workflows.
 
 ## What you’ll find here
 
